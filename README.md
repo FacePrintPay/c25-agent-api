@@ -1,2 +1,37 @@
-# Constellation25 Agent API
-25 autonomous AI agents orchestrated via Codex Cloud
+# c25-agent-api
+
+- package-lock.json
+- package.json
+- run.sh
+- vercel.json
+- $MCP_ROOT/agents/agent-1/run.sh
+- $MCP_ROOT/agents/agent-10/run.sh
+- $MCP_ROOT/agents/agent-11/run.sh
+- $MCP_ROOT/agents/agent-12/run.sh
+- $MCP_ROOT/agents/agent-13/run.sh
+- $MCP_ROOT/agents/agent-14/run.sh
+- $MCP_ROOT/agents/agent-15/run.sh
+- $MCP_ROOT/agents/agent-16/run.sh
+- $MCP_ROOT/agents/agent-17/run.sh
+- $MCP_ROOT/agents/agent-18/run.sh
+- $MCP_ROOT/agents/agent-19/run.sh
+- $MCP_ROOT/agents/agent-2/run.sh
+- $MCP_ROOT/agents/agent-20/run.sh
+- $MCP_ROOT/agents/agent-21/run.sh
+- $MCP_ROOT/agents/agent-22/run.sh
+- $MCP_ROOT/agents/agent-23/run.sh
+- $MCP_ROOT/agents/agent-24/run.sh
+- $MCP_ROOT/agents/agent-25/run.sh
+- $MCP_ROOT/agents/agent-3/run.sh
+- $MCP_ROOT/agents/agent-4/run.sh
+- $MCP_ROOT/agents/agent-5/run.sh
+- $MCP_ROOT/agents/agent-6/run.sh
+- $MCP_ROOT/agents/agent-7/run.sh
+- $MCP_ROOT/agents/agent-8/run.sh
+- $MCP_ROOT/agents/agent-9/run.sh
+- .aios/blueprint.md
+- .aios/manifest.json
+- prompts/aios_core.md
+- scripts/aios_bootstrap.sh
+- scripts/publish-github-pages.sh
+- tests/test.sh
