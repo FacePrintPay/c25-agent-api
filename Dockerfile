@@ -1,7 +1,6 @@
-FROM node:18-alpine
+FROM python:3.11-slim
 WORKDIR /app
-COPY package*.json ./
-RUN npm install --production 2>/dev/null || true
 COPY . .
-EXPOSE 3000
-CMD ["npm", "start"]
+RUN pip install --no-cache-dir fastapi uvicorn
+EXPOSE 8080
+CMD ["bash","entrypoint_chain.sh"]
