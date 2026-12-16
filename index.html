@@ -1,222 +1,80 @@
-<div id='c25-bar' style='background:#090d16;border-bottom:1px solid #1e293b;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;font-family:system-ui,sans-serif;font-size:13px'><strong>C25 // c25-agent-api (LAYER_1_AGENT_SWARM)</strong><span><a href='https://github.io?node=c25-agent-api&repo=FacePrintPay/c25-agent-api' target='_blank' style='background:#7c3aed;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>Obsidian WebView &nearr;</a> <a href='https://github.io?node=c25-agent-api&repo=FacePrintPay/c25-agent-api' target='_blank' style='background:#0d9488;color:#fff;padding:5px 10px;border-radius:7px;text-decoration:none;font-weight:700'>System Graph &nearr;</a> <a href='index.html'>Home</a> | <a href='canvas.html'>Canvas</a> | <a href='sponsorship.html'>Sponsor</a></span></div>
-<!DOCTYPE html><html><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaTHos Virtual Platform Documentation</title>
-    <!-- Tailwind CSS with production optimization -->
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head><body class="bg-gray-50">
-<main class="max-w-4xl mx-auto p-6">
-<div class="flex justify-between items-center border-b border-white/15 pb-4 mb-6">
-<h1 class="text-2xl font-bold">c25-agent-api</h1>
-<button onclick="m.style.display='flex';q.focus()" class="px-3 py-1.5 rounded bg-white/10 border border-white/20 text-xs">AI Prompt</button>
-</div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">package-lock.json</div><pre class="text-xs whitespace-pre-wrap opacity-80"></pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">package.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;name&quot;: &quot;c25-agent-api&quot;,
-  &quot;version&quot;: &quot;1.0.0&quot;,
-  &quot;description&quot;: &quot;C25 Constellation25 module - c25-agent-api&quot;,
-  &quot;main&quot;: &quot;index.js&quot;,
-  &quot;scripts&quot;: {
-    &quot;start&quot;: &quot;node index.js 2&gt;/dev/null || bash run.sh&quot;,
-    &quot;test&quot;: &quot;bash tests/test.sh 2&gt;/dev/null || echo &#x27;no tests&#x27;&quot;,
-    &quot;build&quot;: &quot;bash src/build.sh 2&gt;/dev/null || echo &#x27;built&#x27;&quot;
-  },
-  &quot;author&quot;: &quot;Cygel White / FacePrintPay&quot;,
-  &quot;license&quot;: &quot;MIT&quot;,
-  &quot;c25&quot;: {
-    &quot;agent&quot;: &quot;c25-agent-api&quot;,
-    &quot;system&quot;: &quot;Constellation25&quot;,
-    &quot;pathos&quot;: &quot;http://localhost:3000&quot;
-  }
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">vercel.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;version&quot;: 2,
-  &quot;buildCommand&quot;: &quot;&quot;,
-  &quot;outputDirectory&quot;: &quot;.&quot;,
-  &quot;cleanUrls&quot;: true,
-  &quot;trailingSlash&quot;: false
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-1/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 1 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_01.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-10/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 10 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_10.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-11/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 11 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_11.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-12/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 12 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_12.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-13/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 13 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_13.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-14/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 14 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_14.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-15/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 15 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_15.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-16/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 16 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_16.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-17/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 17 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_17.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-18/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 18 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_18.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-19/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 19 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_19.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-2/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 2 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_02.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-20/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 20 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_20.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-21/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 21 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_21.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-22/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 22 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_22.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-23/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 23 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_23.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-24/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 24 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_24.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-25/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 25 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_25.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-3/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 3 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_03.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-4/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 4 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_04.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-5/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 5 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_05.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-6/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 6 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_06.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-7/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 7 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_07.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-8/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 8 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_08.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">$MCP_ROOT/agents/agent-9/run.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-# Agent 9 wrapper
-exec bash &quot;/data/data/com.termux/files/home/c25_store/agents/agent_09.sh&quot; &quot;$@&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/blueprint.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Blueprint for c25-agent-api
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>c25-agent-api | Constellation-25 &amp; AiMetaverse</title>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="refresh" content="0; url=https://docs.github.com/pages" />
+    <link rel="icon" type="image/x-icon" href="https://github.io/favicon.ico" />
+    <link type="text/css" href="https://github.io/css/pages.css" media="all" rel="stylesheet">
 
-Project:
-- c25-agent-api
-- AI OS runtime
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
 
-Primary agents:
-1. Security controls
-2. Memory orchestration
-3. Tool routing
-4. Governed execution
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="GitHub Pages" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<meta property="og:description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<link rel="canonical" href="https://pages.github.com/" />
+<meta property="og:url" content="https://pages.github.com/" />
+<meta property="og:site_name" content="GitHub Pages" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="GitHub Pages" />
+<meta name="twitter:site" content="@github" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.","headline":"GitHub Pages","name":"GitHub Pages","url":"https://pages.github.com/"}</script>
+<!-- End Jekyll SEO tag -->
 
-Operational loop:
-Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat
+  
+  
+  <style>
+    .c25-topbar { position:sticky; top:0; z-index:999; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; padding:12px 20px; background:rgba(7,10,20,0.9); backdrop-filter:blur(12px); border-bottom:1px solid rgba(148,163,184,0.18); }
+    .c25-topbar a { color:#e2e8f0; text-decoration:none; font-size:0.85rem; font-weight:600; padding:6px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.22); }
+    .c25-topbar a.btn-obs { background:#7c3aed; border-color:#7c3aed; color:#fff; }
+    .c25-topbar a.btn-grp { background:#0d9488; border-color:#0d9488; color:#fff; }
+    .c25-wrap { max-width:1080px; margin:0 auto; padding:2.2rem 1.25rem; }
+    .c25-box { background:rgba(15,23,42,0.82); border:1px solid rgba(148,163,184,0.18); border-radius:16px; padding:1.6rem; margin-bottom:1.25rem; }
+    .c25-badge { display:inline-block; padding:4px 12px; border-radius:999px; border:1px solid #38bdf8; color:#38bdf8; font-size:0.78rem; font-weight:600; margin-bottom:0.75rem; }
+    .c25-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1.1rem; }
+  </style>
+</head>
+<body>
+  <header class="c25-topbar">
+    <div><strong>CONSTELLATION-25</strong> <span style="color:#38bdf8;">// c25-agent-api</span></div>
+    <nav style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="https://github.io" target="_blank">AiMetaverse Live</a>
+      <a class="btn-obs" href="https://github.ioc25-agent-api&repo=FacePrintPay/c25-agent-api" target="_blank">Obsidian WebView &nearr;</a>
+      <a class="btn-grp" href="https://github.ioc25-agent-api&repo=FacePrintPay/c25-agent-api" target="_blank">System Graph &nearr;</a>
+      <a href="canvas.html">AIOS Canvas</a>
+      <a href="sponsorship.html">Sponsorship</a>
+    </nav>
+  </header>
 
-Governance:
-- sandbox risky shell actions
-- require human approval for high-risk operations
-- keep memory, logs, and state audited
-- validate every tool invocation
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/manifest.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;project&quot;: &quot;c25-agent-api&quot;,
-  &quot;tagline&quot;: &quot;AI OS runtime&quot;,
-  &quot;ai_os&quot;: true,
-  &quot;layers&quot;: {
-    &quot;ui&quot;: [&quot;TypeScript&quot;, &quot;HTML&quot;, &quot;CSS&quot;],
-    &quot;orchestration&quot;: [&quot;Python&quot;, &quot;Agent loops&quot;, &quot;Memory&quot;, &quot;Model routing&quot;],
-    &quot;system_engine&quot;: [&quot;C++&quot;, &quot;Rust&quot;, &quot;Vector DB&quot;, &quot;LLM runtime&quot;],
-    &quot;kernel_core&quot;: [&quot;C&quot;, &quot;Assembly&quot;, &quot;HAL&quot;, &quot;MMU&quot;]
-  },
-  &quot;agents&quot;: [
-    &quot;Security controls&quot;,
-    &quot;Memory orchestration&quot;,
-    &quot;Tool routing&quot;,
-    &quot;Governed execution&quot;
-  ]
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">prompts/aios_core.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Prompt Layer for c25-agent-api
+  <main class="c25-wrap">
+    <section class="c25-box">
+      <div class="c25-badge">LAYER_1_AGENT_SWARM &bull; Apache-2.0</div>
+      
+      <h1 style="margin:0.25rem 0 0.6rem;font-size:2rem;">c25-agent-api</h1>
+      <p style="opacity:0.88;font-size:1.05rem;line-height:1.6;">Autonomous planetary agent & multi-agent orchestration node.</p>
+      <p style="font-size:0.9rem;opacity:0.8;"><strong>Repository:</strong> <code>FacePrintPay/c25-agent-api</code> &bull; <strong>Stack:</strong> <code>HTML (4) • SQL (1) • Shell (29)</code></p>
+    </section>
 
-Operational directive:
-- Reason before action
-- Validate tool output
-- Maintain human approval for risky operations
-- Prefer modular solutions
-- Preserve memory and context integrity
-- Keep all state changes auditable
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">scripts/aios_bootstrap.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env bash
-set -euo pipefail
-
-echo &quot;AI OS bootstrap initiated for c25-agent-api&quot;
-echo &quot;Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">scripts/publish-github-pages.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env bash
-set -euo pipefail
-REMOTE_URL=&quot;${1:-}&quot;
-BRANCH=&quot;${PAGES_BRANCH:-main}&quot;
-if [[ -z &quot;$REMOTE_URL&quot; ]]; then
-  echo &quot;Usage: bash scripts/publish-github-pages.sh https://github.com/USER/REPO.git&quot; &gt;&amp;2
-  exit 1
-fi
-git init &gt;/dev/null
-if ! git remote get-url origin &gt;/dev/null 2&gt;&amp;1; then
-  git remote add origin &quot;$REMOTE_URL&quot;
-else
-  git remote set-url origin &quot;$REMOTE_URL&quot;
-fi
-# FIX 3: Include artifacts/ and artifacts.json in staged set
-git add index.html README.md scripts artifacts/ artifacts.json 2&gt;/dev/null || \
-git add index.html README.md scripts
-git commit -m &quot;Deploy to GitHub Pages&quot; --allow-empty
-git push -u origin &quot;$BRANCH&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">tests/test.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/data/data/com.termux/files/usr/bin/bash
-echo &quot;🧪 Testing: c25-agent-api&quot;
-# Test 1: Module exists
-[ -f &quot;$(dirname $0)/../run.sh&quot; ] || [ -f &quot;$(dirname $0)/../index.js&quot; ] &amp;&amp;     echo &quot;✅ Entry point exists&quot; || echo &quot;❌ No entry point&quot;
-# Test 2: PATHOS connection
-curl -s --max-time 3 http://localhost:3000/api/proxy &gt; /dev/null &amp;&amp;     echo &quot;✅ PATHOS connected&quot; || echo &quot;⚠️  PATHOS offline&quot;
-echo &quot;✅ c25-agent-api tests done&quot;
-</pre></div></main>
-<div id="m" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-<div class="w-full max-w-xl rounded-xl border border-white/20 bg-slate-950 p-4 flex flex-col gap-3 max-h-[80vh]">
-<div class="flex justify-between items-center border-b border-white/10 pb-2">
-<span class="font-bold text-sm">c25-agent-api // AI Prompt</span>
-<button onclick="m.style.display='none'" class="text-xs px-2 py-1 border border-white/20 rounded">X</button>
-</div>
-<div id="log" class="overflow-y-auto text-xs space-y-2 min-h-[150px] opacity-90"><div>Prompt ready. Search codebase or ask about functions:</div></div>
-<div class="flex gap-2">
-<input id="q" autofocus onkeydown="if(event.key==='Enter')ask()" placeholder="Ask c25-agent-api..." class="flex-1 bg-black border border-white/20 rounded px-3 py-2 text-sm">
-<button onclick="ask()" class="bg-white text-black font-bold px-4 py-2 rounded text-sm">Send</button>
-</div></div></div>
-<script id="db" type="application/json">[{"path": "package-lock.json", "content": ""}, {"path": "package.json", "content": "{\n  \"name\": \"c25-agent-api\",\n  \"version\": \"1.0.0\",\n  \"description\": \"C25 Constellation25 module - c25-agent-api\",\n  \"main\": \"index.js\",\n  \"scripts\": {\n    \"start\": \"node index.js 2>/dev/null || bash run.sh\",\n    \"test\": \"bash tests/test.sh 2>/dev/null || echo 'no tests'\",\n    \"build\": \"bash src/build.sh 2>/dev/null || echo 'built'\"\n  },\n  \"author\": \"Cygel White / FacePrintPay\",\n  \"license\": \"MIT\",\n  \"c25\": {\n    \"agent\": \"c25-agent-api\",\n    \"system\": \"Constellation25\",\n    \"pathos\": \"http://localhost:3000\"\n  }\n}\n"}, {"path": "run.sh", "content": "\n"}, {"path": "vercel.json", "content": "{\n  \"version\": 2,\n  \"buildCommand\": \"\",\n  \"outputDirectory\": \".\",\n  \"cleanUrls\": true,\n  \"trailingSlash\": false\n}\n"}, {"path": "$MCP_ROOT/agents/agent-1/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 1 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_01.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-10/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 10 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_10.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-11/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 11 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_11.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-12/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 12 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_12.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-13/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 13 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_13.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-14/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 14 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_14.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-15/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 15 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_15.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-16/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 16 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_16.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-17/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 17 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_17.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-18/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 18 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_18.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-19/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 19 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_19.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-2/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 2 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_02.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-20/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 20 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_20.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-21/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 21 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_21.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-22/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 22 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_22.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-23/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 23 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_23.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-24/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 24 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_24.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-25/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 25 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_25.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-3/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 3 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_03.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-4/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 4 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_04.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-5/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 5 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_05.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-6/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 6 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_06.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-7/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 7 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_07.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-8/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 8 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_08.sh\" \"$@\"\n"}, {"path": "$MCP_ROOT/agents/agent-9/run.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\n# Agent 9 wrapper\nexec bash \"/data/data/com.termux/files/home/c25_store/agents/agent_09.sh\" \"$@\"\n"}, {"path": ".aios/blueprint.md", "content": "# AI OS Blueprint for c25-agent-api\n\nProject:\n- c25-agent-api\n- AI OS runtime\n\nPrimary agents:\n1. Security controls\n2. Memory orchestration\n3. Tool routing\n4. Governed execution\n\nOperational loop:\nPlan -> Reason -> Tool -> Validate -> Repeat\n\nGovernance:\n- sandbox risky shell actions\n- require human approval for high-risk operations\n- keep memory, logs, and state audited\n- validate every tool invocation\n"}, {"path": ".aios/manifest.json", "content": "{\n  \"project\": \"c25-agent-api\",\n  \"tagline\": \"AI OS runtime\",\n  \"ai_os\": true,\n  \"layers\": {\n    \"ui\": [\"TypeScript\", \"HTML\", \"CSS\"],\n    \"orchestration\": [\"Python\", \"Agent loops\", \"Memory\", \"Model routing\"],\n    \"system_engine\": [\"C++\", \"Rust\", \"Vector DB\", \"LLM runtime\"],\n    \"kernel_core\": [\"C\", \"Assembly\", \"HAL\", \"MMU\"]\n  },\n  \"agents\": [\n    \"Security controls\",\n    \"Memory orchestration\",\n    \"Tool routing\",\n    \"Governed execution\"\n  ]\n}\n"}, {"path": "prompts/aios_core.md", "content": "# AI OS Prompt Layer for c25-agent-api\n\nOperational directive:\n- Reason before action\n- Validate tool output\n- Maintain human approval for risky operations\n- Prefer modular solutions\n- Preserve memory and context integrity\n- Keep all state changes auditable\n"}, {"path": "scripts/aios_bootstrap.sh", "content": "#!/usr/bin/env bash\nset -euo pipefail\n\necho \"AI OS bootstrap initiated for c25-agent-api\"\necho \"Plan -> Reason -> Tool -> Validate -> Repeat\"\n"}, {"path": "scripts/publish-github-pages.sh", "content": "#!/usr/bin/env bash\nset -euo pipefail\nREMOTE_URL=\"${1:-}\"\nBRANCH=\"${PAGES_BRANCH:-main}\"\nif [[ -z \"$REMOTE_URL\" ]]; then\n  echo \"Usage: bash scripts/publish-github-pages.sh https://github.com/USER/REPO.git\" >&2\n  exit 1\nfi\ngit init >/dev/null\nif ! git remote get-url origin >/dev/null 2>&1; then\n  git remote add origin \"$REMOTE_URL\"\nelse\n  git remote set-url origin \"$REMOTE_URL\"\nfi\n# FIX 3: Include artifacts/ and artifacts.json in staged set\ngit add index.html README.md scripts artifacts/ artifacts.json 2>/dev/null || \\\ngit add index.html README.md scripts\ngit commit -m \"Deploy to GitHub Pages\" --allow-empty\ngit push -u origin \"$BRANCH\"\n"}, {"path": "tests/test.sh", "content": "#!/data/data/com.termux/files/usr/bin/bash\necho \"\ud83e\uddea Testing: c25-agent-api\"\n# Test 1: Module exists\n[ -f \"$(dirname $0)/../run.sh\" ] || [ -f \"$(dirname $0)/../index.js\" ] &&     echo \"\u2705 Entry point exists\" || echo \"\u274c No entry point\"\n# Test 2: PATHOS connection\ncurl -s --max-time 3 http://localhost:3000/api/proxy > /dev/null &&     echo \"\u2705 PATHOS connected\" || echo \"\u26a0\ufe0f  PATHOS offline\"\necho \"\u2705 c25-agent-api tests done\"\n"}]</script>
-<script>
-const DB=JSON.parse(db.textContent);q.focus();
-function ask(){const v=q.value.trim();if(!v)return;q.value='';log.innerHTML+=`<div class="p-2 bg-white/10 rounded"><b>You:</b> ${v}</div>`;const h=DB.filter(f=>f.path.toLowerCase().includes(v.toLowerCase())||f.content.toLowerCase().includes(v.toLowerCase()));log.innerHTML+=`<div class="p-2 bg-white/5 rounded whitespace-pre-wrap">${h.length?h.slice(0,2).map(x=>x.path+':\n'+x.content.slice(0,400)).join('\n\n'):'Files: '+DB.map(x=>x.path).join(', ')}</div>`;log.scrollTop=log.scrollHeight;}
-</script></body></html>
+    <div class="c25-cols">
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Node Purpose &amp; End-User Context</h2>
+        <p style="opacity:0.85;font-size:0.93rem;line-height:1.55;">Provides verified web portal, API endpoints, and AIOS mesh integration for c25-agent-api.</p>
+      </section>
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Chained Runtime &amp; Manifests</h2>
+        <p style="font-size:0.88rem;line-height:1.65;">
+          <strong>Entrypoint Chain:</strong> <code>./entrypoint_chain.sh</code><br/>
+          <strong>Control Plane:</strong> <code>.aios/manifest.json</code> &bull; <code>BUILD_MANIFEST.json</code><br/>
+          <strong>Notebook:</strong> <code>notebooks/c25-agent-api_aios.ipynb</code>
+        </p>
+      </section>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
