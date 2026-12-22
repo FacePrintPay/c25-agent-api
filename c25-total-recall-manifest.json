@@ -1,0 +1,28 @@
+{
+  "repo": "FacePrintPay/c25-agent-api",
+  "stack": [
+    ".sh(31)",
+    ".json(6)",
+    ".html(6)",
+    ".yml(4)",
+    ".md(3)"
+  ],
+  "what_it_does": "Built by https://www.blackbox.ai",
+  "file_count": 60,
+  "vercel_url": "https://blackboxai-1742356607403.vercel.app",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25-VERIFIED-BACKEND/d40f4_sovereign_recovery/corpus/corpus/c25-agent-api/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-agent-api/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/c25-agent-api/README.md",
+    "recovered://ALL-FILES/termux_home/c25_monetization_pack/task_scaffolds/repo_chain_c25-agent-api_C25_25x25_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/c25_monetization_pack/task_scaffolds/repo_chain_c25-agent-api_C25_COMPLETE_BUILD_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/constellation25.v1/repos/c25-agent-api/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-agent-api/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/constellation25/repos/c25-agent-api/README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-agent-api/C25_25x25_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-agent-api/C25_COMPLETE_BUILD_MANIFEST.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-agent-api/C25_MESH_README.md",
+    "recovered://ALL-FILES/termux_home/repo_chain/c25-agent-api/INDEX_DISCOVERY.md"
+  ],
+  "synced_at": "2026-12-21T21:05:01.117996"
+}
